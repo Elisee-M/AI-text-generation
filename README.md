@@ -1,34 +1,29 @@
 # LFM2.5 Text Generation Demo
 
-```yaml
-project: LFM2.5 Text Generation Demo
-description: >
-  A simple Python example showing how to run the
-  LiquidAI LFM2.5-1.2B-Instruct language model using
-  Hugging Face Transformers for text generation.
+## Description
+Simple Python demo for text generation using **LiquidAI LFM2.5-1.2B-Instruct** with Hugging Face Transformers.
 
-requirements:
-  - Python 3.9+
-  - PyTorch
-  - transformers
+## Requirements
+- Python 3.9+
+- PyTorch
+- transformers
 
-install:
-  command: pip install -U transformers torch
+## Install
+```bash
+pip install -U transformers torch
+```
+# Usage
 
-usage:
-  script_features:
-    - Loads the LFM2.5-1.2B-Instruct model
-    - Tokenizes a user prompt
-    - Generates a streamed text response
-  example_prompt: "What is C?"
+Loads the LFM2.5 model
+Tokenizes a prompt
+Generates text output
 
-notes:
-  device_map: auto
-  precision: bfloat16
-  flash_attention: Optional (GPU dependent)
+Example prompt:  What is C?
 
-model:
-  name: LiquidAI/LFM2.5-1.2B-Instruct
-  type: Causal Language Model (Instruction-tuned)
+# Model
 
-footer: "Happy experimenting 🤖✨"
+Name: LiquidAI/LFM2.5-1.2B-Instruct
+Type: Instruction-tuned causal language model
+Notes: device_map=auto, precision=bfloat16, flash attention optional
+
+Happy experimenting 🤖✨
